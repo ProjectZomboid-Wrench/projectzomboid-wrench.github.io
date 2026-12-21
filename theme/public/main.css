@@ -1,0 +1,9 @@
+body { --bs-link-color-rgb: 0,105,100; --bs-link-hover-color-rgb: 150,82,0; --bs-body-font-family: system-ui,sans-serif; }
+[data-bs-theme=dark] body { --bs-link-color-rgb: 108,219,198; --bs-link-hover-color-rgb: 255,201,101; }
+.navbar-brand { font-weight: 800; letter-spacing: -.04em; }
+.navbar-brand img { width: 32px; margin-right: .6rem; }
+article h1 { font-weight: 780; letter-spacing: -.04em; }
+article h2 { font-size: 1.55rem; margin-top: 2rem; font-weight: 700; }
+article p,article li { line-height: 1.72; }
+article pre { border-radius: 8px; }
+article { overflow-wrap: anywhere; }

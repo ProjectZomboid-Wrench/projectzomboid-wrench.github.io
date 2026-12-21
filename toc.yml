@@ -1,0 +1,7 @@
+- name: Guides
+  href: guides/
+  homepage: guides/quickstart.md
+- name: API reference
+  href: api/
+- name: GitHub
+  href: https://github.com/ProjectZomboid-Wrench

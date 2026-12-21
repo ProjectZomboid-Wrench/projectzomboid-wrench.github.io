@@ -1,0 +1,32 @@
+- name: Players
+  items:
+    - name: Install a mod
+      href: players.md
+    - name: Troubleshooting
+      href: troubleshooting.md
+- name: Mod authors
+  items:
+    - name: Your first mod
+      href: quickstart.md
+    - name: Manual setup
+      href: manual.md
+    - name: Events and object lifetime
+      href: events.md
+    - name: Java and Lua
+      href: interop.md
+    - name: Package a mod
+      href: distribution.md
+- name: Cookbook
+  items:
+    - name: Gather matching items
+      href: inventory.md
+    - name: Toggle room lights
+      href: lights.md
+    - name: Show a needs alert
+      href: alerts.md
+- name: Reference
+  items:
+    - name: Find a type
+      href: reference.md
+    - name: Versions and credits
+      href: releases.md

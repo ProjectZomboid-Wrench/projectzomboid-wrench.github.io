@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 340" fill="none">
+<defs>
+ <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#699b97" opacity=".30"/></pattern>
+ <pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(65)"><path d="M0 0V6" stroke="#ffbf51" stroke-width="2"/></pattern>
+</defs>
+<rect x="12" y="2" width="408" height="336" fill="url(#g)"/>
+<g stroke="#8ac2ba" stroke-width="1.2" opacity=".8">
+<circle cx="324" cy="91" r="83" stroke-dasharray="5 5"/><circle cx="101" cy="245" r="61"/>
+<path d="M19 245H183M101 165V324M223 91H425M324 0V194" stroke-dasharray="12 4 2 4"/>
+<path d="M182 80H73v34M167 80l-14-6m14 6-14 6M173 66v28M101 312h223M324 299v25M101 312l10-4m-10 4 10 4m213-4-10-4m10 4-10 4"/>
+</g>
+<g transform="translate(101 245) rotate(-34.6)" stroke="#ffbf51" stroke-linejoin="round">
+<path d="M35-27H198Q210-27 221-41A65 65 0 0 1 322-42H258L235-1 258 40H324A65 65 0 0 1 221 41Q210 27 198 27H35A44 44 0 1 1 35-27Z" fill="#193f40" stroke-width="3"/>
+<path d="M35 19H203Q213 20 225 35Q252 65 297 52Q253 77 221 41Q210 27 198 27H35A44 44 0 0 1-44 0A46 46 0 0 0 35 19Z" fill="url(#h)"/>
+<path d="M47-12H194Q206 0 194 12H47Q52 0 47-12Z" fill="#102d31"/>
+<path d="M-14-24H14L28 0 14 24H-14L-28 0Z" fill="#102d31" stroke-width="3"/>
+<path d="M-10-17H10L20 0 10 17H-10L-20 0Z" stroke-width="1"/>
+<path d="M220-23Q245-64 293-53M251-37L230-1 251 36" stroke-width="2"/>
+</g>
+<g font-family="monospace" font-size="13" letter-spacing="2" fill="#a9d7ce"><text x="68" y="65">FIG. 01</text><text x="186" y="302">42.23</text></g>
+</svg>
