@@ -9,6 +9,10 @@ This edition covers Project Zomboid **Build 42.23**. The table lists the version
 | Lua | [Wrench.Game.Lua 42.23.0](https://www.nuget.org/packages/Wrench.Game.Lua/42.23.0) | UI, actions and Lua classes |
 | Starter | [Wrench.Templates 1.0.0](https://www.nuget.org/packages/Wrench.Templates/1.0.0) | The `wrenchmod` project template |
 
+## Loader compatibility
+
+For Build 42.23, look for a stable `42.23.x` loader on [GitHub Releases](https://github.com/ProjectZomboid-Wrench/Wrench/releases). The loader, Java bindings and Lua bindings have independent revisions. The core API follows its own version sequence. Check the release notes for the packages a loader actually includes. See the [player guide](players.md) for setup and platform limits.
+
 ## Update an existing mod
 
 The first two binding version numbers identify the game line. The last number tracks binding revisions. Java and Lua can ship different revisions. The template selects stable `0.1.*` and `42.23.*` packages. To reproduce this snapshot, use the [pinned project](manual.md). For a preview, select a specific published prerelease and check the loader provides the same assemblies.
