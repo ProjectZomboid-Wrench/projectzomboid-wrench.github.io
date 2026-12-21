@@ -2,8 +2,6 @@
   items:
     - name: Install a mod
       href: players.md
-    - name: Troubleshooting
-      href: troubleshooting.md
 - name: Mod authors
   items:
     - name: Your first mod
@@ -16,6 +14,8 @@
       href: interop.md
     - name: Package a mod
       href: distribution.md
+    - name: Troubleshooting
+      href: troubleshooting.md
 - name: Cookbook
   items:
     - name: Gather matching items

@@ -17,7 +17,7 @@ For a local mod, put the folder containing `42/` and `common/` in your user prof
 
 ## 3. Check the first launch
 
-Start with a new test save. If the main menu says **Wrench is not installed**, the support mod loaded but could not find the running loader. [Check the installation](troubleshooting.md) before changing your save.
+Start with a new test save. If the main menu says **Wrench is not installed**, the support mod loaded but could not find the running loader. [Check the installation](troubleshooting.md#wrench-is-missing-or-the-dll-fails-to-load) before changing your save.
 
 ### What does a full access prompt mean?
 
