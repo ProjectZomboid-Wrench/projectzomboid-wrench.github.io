@@ -11,6 +11,10 @@ Use the search box for a C# name such as `IsoPlayer` or `InventoryMenuFiller`. I
 | Add a right-click action | [InventoryMenuFiller](xref:Zomboid.Lua.ContextMenus.InventoryMenuFiller), [WorldMenuFiller](xref:Zomboid.Lua.ContextMenus.WorldMenuFiller) |
 | Add settings or UI | [ModOptions](xref:Zomboid.Lua.Options.ModOptions), [ISPanel](xref:Zomboid.Lua.ISPanel) |
 
+## Browse Lua by source folder
+
+Open [Zomboid.Lua](xref:Zomboid.Lua) and follow the folders under `media/lua`. For example, [client → ISUI](../api/lua/client/ISUI.md) contains [ISSpinBox](xref:Zomboid.Lua.ISSpinBox), [ISLabel](xref:Zomboid.Lua.ISLabel) and [ISUIElement](xref:Zomboid.Lua.ISUIElement). In C#, all three still use `using Zomboid.Lua;`.
+
 ## Read a binding
 
 For example, [the Java IsoPlayer class](https://projectzomboid.com/modding/zombie/characters/IsoPlayer.html) maps to `Zomboid.Java.Characters.IsoPlayer`. The upstream JavaDocs give context for the original class. Check the C# reference for the exact names, overloads and available members in this release. The game exposes only part of its Java API to Lua, and the upstream docs may describe a different game build.

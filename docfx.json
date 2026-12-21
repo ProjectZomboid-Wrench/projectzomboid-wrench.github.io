@@ -5,7 +5,7 @@
     "disableGitFeatures": true
   }],
   "build": {
-    "content": [{"files": ["toc.yml","guides/**.md","guides/toc.yml","api/**.yml"]}],
+    "content": [{"files": ["toc.yml","guides/**.md","guides/toc.yml","api/**.yml","api/lua/**.md"]}],
     "resource": [{"files": ["assets/**"]}],
     "output": "_site",
     "template": ["default", "modern", "theme"],

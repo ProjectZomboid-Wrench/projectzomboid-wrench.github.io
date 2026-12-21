@@ -21,6 +21,10 @@ jobs:
           dotnet-version: |
             10.0.x
             11.0.x
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install -r requirements.txt
       - run: dotnet tool restore
       - run: python3 build.py
       - uses: actions/upload-pages-artifact@v4

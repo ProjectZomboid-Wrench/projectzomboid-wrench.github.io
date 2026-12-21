@@ -7,6 +7,7 @@ Source for the Project Zomboid Wrench organisation site. The first edition cover
 Use Python 3.10+, Git, tar and the .NET 11 SDK. With an 11 RC SDK, also install the stable .NET 10 runtime for DocFX. Run from the repository root.
 
 ```sh
+python3 -m pip install -r requirements.txt
 dotnet tool restore
 python3 build.py
 python3 -m http.server 8080 --directory _site --bind 127.0.0.1
@@ -24,6 +25,7 @@ Open [the local site](http://127.0.0.1:8080/). The generated navigation and full
 - The build compiles the manual project and example code blocks, then reads the restored DLLs and any XML documentation supplied by the packages. Missing binding comments are generated from the repository commit in each NuGet manifest. The actual API surface comes from the published DLLs.
 - Cookbook listings reference line ranges in the pinned Wrench.Samples source. Check these ranges and their GitHub links when advancing the sample commit. Sample projects are compiled against the selected packages. These checks do not run Project Zomboid.
 - Pinned sources are exported from sibling repositories if available. Otherwise, Git fetches the same commits from GitHub. Uncommitted changes in the other projects are ignored.
+- After DocFX extracts metadata, `lua_folders.py` groups Lua classes and tables using the source paths in their XML summaries. This affects documentation navigation only. Run a full build after changing the grouping logic.
 - DocFX generates guides and reference pages. The homepage uses a small filename index and the full site uses a separate search index of guides, types and declared members. See [source credits](guides/releases.md).
 
 ## Publication

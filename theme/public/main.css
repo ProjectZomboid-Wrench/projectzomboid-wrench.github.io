@@ -7,3 +7,12 @@ article h2 { font-size: 1.55rem; margin-top: 2rem; font-weight: 700; }
 article p,article li { line-height: 1.72; }
 article pre { border-radius: 8px; }
 article { overflow-wrap: anywhere; }
+
+/* Let long folder and type lists flow down the page in alphabetical order. */
+article :is(#folders, #types) + ul {
+  columns: 16rem;
+  column-gap: 2rem;
+  padding-left: 0;
+  list-style: none;
+}
+article :is(#folders, #types) + ul li { break-inside: avoid; }

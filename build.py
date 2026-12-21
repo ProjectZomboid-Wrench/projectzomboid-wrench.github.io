@@ -9,6 +9,8 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
+from lua_folders import group_lua
+
 root = Path(__file__).resolve().parent
 os.chdir(root)
 work = root / ".build"
@@ -128,7 +130,7 @@ def finish():
     index = json.loads((site / "index.json").read_text())
     names = []
     for path, entry in index.items():
-        if not path.startswith("api/"):
+        if not path.startswith("api/") or path.startswith("api/lua/"):
             continue
         name = Path(path).stem
         names.append(name)
@@ -153,6 +155,7 @@ if __name__ == "__main__":
             prepare()
             shutil.rmtree("api", ignore_errors=True)
             docfx("metadata")
+            group_lua(root / "api", work / "assemblies/Wrench.Game.Lua.xml")
         shutil.rmtree(site, ignore_errors=True)
         docfx("build", "--maxParallelism", "4", "--warningsAsErrors")
     finish()

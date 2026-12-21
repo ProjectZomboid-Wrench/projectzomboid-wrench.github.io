@@ -5,6 +5,8 @@ from html import unescape
 import json
 import re
 
+from lua_folders import source_paths
+
 root = Path("_site").resolve()
 pages = list(root.rglob("*.html"))
 anchors = {}
@@ -44,6 +46,39 @@ for page in ["inventory", "lights", "alerts"]:
 for key in ["Wrench.ModInstance", "Zomboid.Java.Characters.IsoPlayer", "Zomboid.Lua.ISPanel"]:
     if root / "api" / (key + ".html") not in anchors:
         bad.append(f"Missing reference page for {key}")
+
+# Folder pages must preserve each binding's original UID and flat URL.
+lua = next(n for n in json.loads((root / "api/toc.json").read_text())["items"]
+           if n.get("topicUid") == "Zomboid.Lua")
+paths = source_paths(".build/assemblies/Wrench.Game.Lua.xml")
+locations = {}
+
+
+def check_folder(node, path=""):
+    for item in node["items"]:
+        uid = item.get("topicUid")
+        if not uid:
+            subpath = (path + "/" + item["name"]).lstrip("/")
+            if item["href"] != f"lua/{subpath}.html":
+                bad.append(f"Wrong folder link for {subpath}")
+            check_folder(item, subpath)
+            continue
+        if uid in locations or path != paths.get(uid, ""):
+            bad.append(f"Unexpected placement for {uid} in {path}")
+        locations[uid] = path
+        expected = uid.replace("`", "-") + ".html"
+        if item["href"] != expected or root / "api" / expected not in anchors:
+            bad.append(f"Missing Lua page for {uid}")
+
+
+check_folder(lua)
+for missing in paths.keys() - locations.keys():
+    bad.append(f"Missing Lua navigation entry for {missing}")
+for name in ["ISSpinBox", "ISLabel", "ISUIElement"]:
+    if locations.get(f"Zomboid.Lua.{name}") != "client/ISUI":
+        bad.append(f"Expected {name} under client/ISUI")
+if locations.get("Zomboid.Lua.LuaGlobals") != "":
+    bad.append("Expected LuaGlobals at the namespace root")
 
 if bad:
     raise SystemExit(f"{len(bad)} broken links\n" + "\n".join(sorted(bad)[:12]))
